@@ -1,0 +1,2 @@
+# PlayWright
+Playwright JavaScripts Only
